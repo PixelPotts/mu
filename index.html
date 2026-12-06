@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mu</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0e14; overflow: hidden; font-family: ui-sans-serif, system-ui, sans-serif; color: #dfe9ff; cursor: ns-resize; user-select: none; }
+  canvas { display: block; }
+  #hud { position: fixed; top: 16px; left: 70px; pointer-events: none; }
+  #time { font-size: 28px; font-variant-numeric: tabular-nums; font-weight: 600; }
+  #deaths { font-size: 14px; opacity: 0.7; }
+  #help { position: fixed; bottom: 14px; left: 70px; font-size: 13px; opacity: 0.6; pointer-events: none; }
+  #dial { position: fixed; left: 22px; top: 15vh; height: 70vh; width: 16px; border-radius: 8px; pointer-events: none;
+    background: linear-gradient(to top, #8fdcff, #9aa6b8 45%, #ff9a3c); opacity: 0.9; }
+  #mark { position: absolute; left: -6px; width: 28px; height: 4px; background: #fff; border-radius: 2px; box-shadow: 0 0 8px #fff; }
+  #mu { position: absolute; left: 30px; font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; transform: translateY(40%); }
+  .end { position: absolute; left: -4px; font-size: 10px; letter-spacing: 1px; opacity: 0.6; }
+  #banner { position: fixed; left: 50%; top: 24%; transform: translateX(-50%); text-align: center; font-size: 44px; font-weight: 700; color: #ffd36a; opacity: 0; transition: opacity .3s; pointer-events: none; }
+  #banner.show { opacity: 1; }
+  #banner small { display: block; font-size: 16px; font-weight: 400; color: #dfe9ff; opacity: 0.7; margin-top: 8px; }
+</style>
+  <script type="module" crossorigin src="./assets/index-R5roYgp4.js"></script>
+</head>
+<body>
+<div id="hud"><div id="time">0.00s</div><div id="deaths"></div></div>
+<div id="dial"><span class="end" style="top:-16px">GLUE</span><span class="end" style="bottom:-16px">ICE</span><div id="mark"></div><div id="mu"></div></div>
+<div id="help">Friction: mouse up/down, W/S or scroll · R: back to checkpoint · Enter: start over</div>
+<div id="banner"></div>
+</body>
+</html>
