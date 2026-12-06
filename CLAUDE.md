@@ -9,3 +9,4 @@ Rough prototype (12/5/26) of a one-input game: a wheel drives itself to the righ
 - Tests: `npm test` (bot wins from the start and from every checkpoint; no single friction wins; hill, belt and crate behaviour). Run after any level or sim change. `node tools/bot.js [mu]` logs a run.
 - Served from `dist/` by user unit `mu.service` on http://localhost:5184: run `npx vite build` after changes.
 - Screenshots: `GALLIUM_DRIVER=d3d12 LD_LIBRARY_PATH=~/.local/opt/chromium-libs/root/usr/lib/x86_64-linux-gnu ~/.venvs/proshop/bin/python tools/shots.py "http://localhost:5184/?bot" OUTDIR [steps.json]`.
+- Live: https://pixelpotts.github.io/mu/ (GitHub Pages from the `gh-pages` branch; the repo is public since 12/5/26 because Pages needs that on this plan). Publish with `bash tools/deploy.sh`.
